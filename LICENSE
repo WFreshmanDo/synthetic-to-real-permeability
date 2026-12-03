@@ -1,0 +1,23 @@
+Synthetic Porous Media Image Dataset
+-----------------------------------
+The synthetic pore images, labels, and fixed split distributed with the
+Synthetic Porous Media Image Dataset by Fengrui Wang are licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+The license text and attribution metadata are in data/synthetic/LICENSE
+and data/synthetic/CITATION.cff.
+
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/WFreshmanDo/synthetic-porous-media-dataset
+
+Code and other repository materials
+-----------------------------------
+Licensing for the source code, model checkpoints, and repository-generated
+tables and results is pending. Rights remain with the respective rights
+holders.
+
+Third-party rock images
+-----------------------
+The upstream rights holders' terms govern the rock images referenced by
+data/real_rock/sources.csv. Obtain those images from the upstream collection.
+
+https://github.com/gengshaoyang/2D-porous-media-images

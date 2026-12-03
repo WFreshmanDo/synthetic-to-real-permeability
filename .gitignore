@@ -1,0 +1,30 @@
+# Python environments, caches, and build artifacts
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/
+
+# Local editor, OS, and temporary files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Generated outputs and locally supplied simulation data
+/outputs/
+/data/synthetic/fields/
+/data/real_rock/fields/
+/data/real_rock/images/
+/data/real_rock/source_masks/
+/comsol_model/

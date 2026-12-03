@@ -1,0 +1,7 @@
+from_model_key,to_model_key,method,n_cases,mean_delta_dex,median_delta_dex,improved_fraction
+image_only_cnn,physics_feature_cnn,circle,30,0.01493701934814453,0.01887235641479492,0.6
+image_only_cnn,physics_feature_cnn,curved_voronoi,120,0.005205842653910319,0.004095554351806641,0.6083333333333333
+image_only_cnn,physics_feature_cnn,voronoi,50,0.00320941162109375,0.0028044700622558583,0.58
+physics_feature_cnn,pinn,circle,30,0.02273959477742513,0.014543914794921873,0.6
+physics_feature_cnn,pinn,curved_voronoi,120,0.02062225023905436,0.018756294250488283,0.9333333333333333
+physics_feature_cnn,pinn,voronoi,50,0.018259628295898434,0.012446975708007811,0.8

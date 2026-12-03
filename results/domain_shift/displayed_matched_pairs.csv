@@ -1,0 +1,7 @@
+anchor_quantile,anchor_percentile_label,anchor_phi_raw,match_pair_id,pair_abs_delta_phi_raw,selection_anchor_distance,selection_uses_permeability,selection_uses_image_appearance,domain,sample_id,source_rock_id,original_flow_axis,rotation_ccw_degrees,phi_raw,phi_comp,reference_log10_k,pixel_size_x_mm,pixel_size_y_mm,archived_ridge_dc_mm
+0.2,20th percentile,0.2583375,23,1.8750000000011813e-05,0.0,False,False,Synthetic training,batch02_curved_voronoi_0149,,x,0,0.25831875,0.25831875,-11.71974420035343,0.0025,0.0025,
+0.2,20th percentile,0.2583375,23,1.8750000000011813e-05,0.0,False,False,Real rock,rock2d_0026_x,rock2d_0026,x,0,0.2583375,0.2576,-12.7608002174,0.0025,0.0025,0.005
+0.5,50th percentile,0.337640625,113,3.124999999998268e-05,0.0013718749999999669,False,False,Synthetic training,batch01_curved_voronoi_0180,,x,0,0.33898125,0.33898125,-11.306542403822885,0.0025,0.0025,
+0.5,50th percentile,0.337640625,113,3.124999999998268e-05,0.0013718749999999669,False,False,Real rock,rock2d_0079_x,rock2d_0079,x,0,0.3390125,0.33600625,-11.6535924263,0.0025,0.0025,0.01
+0.8,80th percentile,0.4082125,160,2.4999999999997247e-05,0.0,False,False,Synthetic training,batch01_curved_voronoi_0261,,x,0,0.4082375,0.4082375,-10.837706054545556,0.0025,0.0025,
+0.8,80th percentile,0.4082125,160,2.4999999999997247e-05,0.0,False,False,Real rock,rock2d_0104_y,rock2d_0104,y,90,0.4082125,0.4082125,-10.8211311639,0.0025,0.0025,0.025
